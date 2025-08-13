@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">AI Quiz</div>
+        <select id="subject-select">
+            <option value="general">General Knowledge</option>
+            <option value="science">Science</option>
+            <option value="history">History</option>
+            <option value="programming">Programming</option>
+        </select>
+        <button id="start-btn">Start Quiz</button>
+    </nav>
+
+    <div class="container">
+        <div id="score-container">Score: 0 / 0</div>
+        <div id="question-container">
+            <div id="question">Loading question...</div>
+            <div id="answer-buttons" class="btn-grid"></div>
+        </div>
+        <button id="next-btn" class="btn hide">Next</button>
+        <button id="restart-btn" class="btn hide">Restart</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
